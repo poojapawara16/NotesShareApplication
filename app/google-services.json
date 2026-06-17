@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "577053334588",
+    "project_id": "notesshareapp-e1c43",
+    "storage_bucket": "notesshareapp-e1c43.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:577053334588:android:fcf45c6748ec8b5f367739",
+        "android_client_info": {
+          "package_name": "com.example.notesshareapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "api-key"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
